@@ -11,6 +11,7 @@ as a formal method.
 
 | Topic | Note |
 |---|---|
+| History: from Turing's 1949 proof to model checking, verified systems and AI | [history.md](history.md) |
 | Curriculum: free courses, lecture videos and textbooks | [curriculum.md](curriculum.md) |
 | TLA+: specifying and model-checking designs, and combining it with property-based testing | [tla-plus.md](formal-specification/tla-plus.md) |
 | TLA+ for data pipelines: exactly-once, checkpoints, table-format commits, and existing specs of Kafka and Delta Lake | [tla-plus-with-data-engineering.md](formal-specification/tla-plus-with-data-engineering.md) |
